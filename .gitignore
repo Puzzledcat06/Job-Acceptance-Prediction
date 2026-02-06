@@ -33,6 +33,7 @@ Thumbs.db
 data/raw/
 data/interim/
 
+models/*.pkl
 
 # --------------------
 # Secrets (if any)
